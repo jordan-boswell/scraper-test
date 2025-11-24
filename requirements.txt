@@ -1,0 +1,5 @@
+selenium>=4.15.0
+
+# Optional: for webdriver-manager approach
+# webdriver-manager>=4.0.0
+
